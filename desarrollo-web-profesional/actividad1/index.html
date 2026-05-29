@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Control Escolar</title>
+</head>
+
+<body>
+  <img src="assets/uarm_logo.png" alt="Logo de la escuela" width="150" align="left" hspace="20"
+    background="lightgray" />
+  <h1>
+    <font face="Arial">Unidad Académica de la Región Norte de Guerrero</font>
+  </h1>
+  <br>
+  <h2>
+    <font face="Arial">Sistema de control escolar</font>
+  </h2>
+
+  <table border="0" cellpadding="5" cellspacing="10" width="100%" height="100%">
+    <thread>
+      <tr bgcolor="lightblue" align="center" width="100%">
+        <th>Lista de alumnos</th>
+        <th>Información detallada del alumno</th>
+      </tr>
+    </thread>
+    <tbody>
+      <tr height="600">
+        <td valign="top">
+          <table border="1" cellpadding="3" cellspacing="0" width="100%" height="10%">
+            <tr>
+              <th align="left">
+                Matrícula
+              </th>
+              <th align="left">
+                Nombre del alumno
+              </th>
+            </tr>
+            <tr>
+              <td>
+                2026001
+              </td>
+              <td>
+                <a href="calificaciones/info-mau.html" target="pantalla_info">Mau Mau Pau</a>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                2026002
+              </td>
+              <td>
+                <a href="calificaciones/info-gomita.html" target="pantalla_info">Gomita Blán Quita</a>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                2026003
+              </td>
+              <td>
+                <a href="calificaciones/info-Tsu.html" target="pantalla_info">Tsu Kita Luna</a>
+              </td>
+            </tr>
+          </table>
+        </td>
+        <td>
+          <iframe frameborder="0" name="pantalla_info" src="calificaciones/index.html" width="100%"
+            height="100%"></iframe>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+
+</html>
